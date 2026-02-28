@@ -3,7 +3,7 @@
     "strict": true,
     "isolatedModules": true,
     "verbatimModuleSyntax": true,
-
+    "allowImportingTsExtensions": true,
     "esModuleInterop": true,
     "skipLibCheck": true,
 
